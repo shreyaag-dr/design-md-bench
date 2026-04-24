@@ -1,0 +1,22 @@
+{
+  "name": "design-md-bench",
+  "version": "0.1.0",
+  "description": "Benchmark how well AI agents (Claude, Gemini) follow a DESIGN.md design system",
+  "type": "module",
+  "scripts": {
+    "bench": "tsx src/index.ts",
+    "bench:claude": "tsx src/index.ts --agents claude",
+    "bench:gemini": "tsx src/index.ts --agents gemini",
+    "bench:all": "tsx src/index.ts --agents claude,gemini"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.39.0",
+    "@google/generative-ai": "^0.21.0",
+    "picocolors": "^1.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "tsx": "^4.0.0",
+    "typescript": "^5.0.0"
+  }
+}
